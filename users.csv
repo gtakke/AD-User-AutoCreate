@@ -1,0 +1,3 @@
+"GivenName,Surname,UserName,OU,Department,Title,EmailAddress"
+"John,Smith,jsmith,OU=TestUsers,DC=yourdomain,DC=local,IT,Support Engineer,jsmith@yourdomain.local"
+"Jane,Doe,jdoe,OU=TestUsers,DC=yourdomain,DC=local,HR,HR Specialist,jdoe@yourdomain.local"

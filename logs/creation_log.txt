@@ -1,0 +1,9 @@
+[2025-11-02 20:42:52] Script started.
+[2025-11-02 20:43:17] Script started.
+[2025-11-02 20:43:20] Script started.
+[2025-11-02 20:45:30] Script started.
+[2025-11-02 20:45:30] ERROR: Failed to create user ''. The term 'New-ADUser' is not recognized as a name of a cmdlet, function, script file, or executable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[2025-11-02 20:45:30] ERROR: Failed to create user ''. The term 'New-ADUser' is not recognized as a name of a cmdlet, function, script file, or executable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[2025-11-02 20:45:30] Script completed.
